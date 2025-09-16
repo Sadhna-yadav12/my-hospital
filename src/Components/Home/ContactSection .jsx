@@ -11,11 +11,7 @@ const ContactSection = () => {
           </button>
           <h2 className="text-3xl font-bold">Let's Contact Our Experts</h2>
           <div className="mt-2">
-            <img
-              src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Trustpilot_Logo.png"
-              alt="Trustpilot"
-              className="h-6 mx-auto"
-            />
+            
           </div>
         </div>
 

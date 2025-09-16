@@ -22,7 +22,7 @@ const Home = () => {
   <FAQSection/>
   <AchievementsSection/>
   <ContactSection/>
-  <BeforeAfterSection/>
+
     </div>
   )
 }

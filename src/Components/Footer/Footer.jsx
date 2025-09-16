@@ -173,32 +173,7 @@ const Footer = () => {
       </div>
 
       {/* Back to top button fixed at bottom right always visible */}
-      <button
-        aria-label="Back to top"
-        onClick={scrollToTop}
-        className="fixed bottom-6 right-6 w-12 h-12 rounded-full bg-blue-900 flex items-center justify-center text-white shadow-lg hover:bg-gray-800 transition z-50"
-      >
-        {/* SVG circle progress */}
-        <svg
-          className="absolute top-0 left-0 w-12 h-12 transform rotate-[-90deg]"
-          width="48"
-          height="48"
-        >
-          <circle
-            stroke="#fff"
-            fill="transparent"
-            strokeWidth="3"
-            strokeDasharray={circumference}
-            strokeDashoffset={strokeDashoffset}
-            r={radius}
-            cx="24"
-            cy="24"
-          />
-        </svg>
-
-        {/* Arrow Icon */}
-        <FaArrowUp className="relative z-10" size={20} />
-      </button>
+   
     </>
   );
 };

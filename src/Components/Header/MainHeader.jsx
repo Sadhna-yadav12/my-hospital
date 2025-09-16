@@ -3,6 +3,7 @@ import { Link, useLocation } from "react-router-dom";
 
 const MainHeader = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [isModalOpen, setIsModalOpen] = useState(false);
   const location = useLocation();
 
   const menuItems = [
@@ -38,12 +39,12 @@ const MainHeader = () => {
                 {item.name}
               </Link>
             ))}
-            <Link
-              to="/appointment"
+            <button
+              onClick={() => setIsModalOpen(true)}
               className="bg-red-600 text-white px-4 py-2 rounded hover:bg-red-700 transition"
             >
               Appointment
-            </Link>
+            </button>
           </div>
 
           {/* Hamburger Button */}
@@ -66,16 +67,93 @@ const MainHeader = () => {
               key={item.name}
               to={item.path}
               className="block py-2 text-gray-700 hover:text-[#1f3c60] transition"
+              onClick={() => setMobileMenuOpen(false)}
             >
               {item.name}
             </Link>
           ))}
-          <Link
-            to="/appointment"
-            className="bg-red-600 text-white rounded hover:bg-red-700 transition px-3 py-1.5 text-center"
+          <button
+            onClick={() => {
+              setIsModalOpen(true);
+              setMobileMenuOpen(false);
+            }}
+            className="bg-red-600 text-white rounded hover:bg-red-700 transition px-3 py-1.5 text-center w-full"
           >
             Appointment
-          </Link>
+          </button>
+        </div>
+      )}
+
+      {/* Modal */}
+      {isModalOpen && (
+        <div className="fixed inset-0 z-[9999] flex items-center justify-center bg-black bg-opacity-50 px-4 overflow-auto">
+          <div className="bg-white w-full max-w-md p-6 mt-20 mb-10 rounded-lg relative shadow-lg">
+            {/* Close Button */}
+            <button
+              onClick={() => setIsModalOpen(false)}
+              className="absolute top-2 right-3 text-gray-600 hover:text-black text-2xl"
+              aria-label="Close Modal"
+            >
+              &times;
+            </button>
+
+            {/* Form Title */}
+            <h2 className="text-xl font-bold mb-4 text-center text-[#001C48]">
+              Appointment Form
+            </h2>
+
+            {/* Form */}
+            <form className="space-y-4">
+              <div>
+                <label className="block font-medium text-sm text-gray-700">
+                  Name
+                </label>
+                <input
+                  type="text"
+                  className="w-full mt-1 p-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-blue-400"
+                  placeholder="Enter your name"
+                  required
+                />
+              </div>
+              <div>
+                <label className="block font-medium text-sm text-gray-700">
+                  Email
+                </label>
+                <input
+                  type="email"
+                  className="w-full mt-1 p-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-blue-400"
+                  placeholder="Enter your email"
+                  required
+                />
+              </div>
+              <div>
+                <label className="block font-medium text-sm text-gray-700">
+                  Address
+                </label>
+                <input
+                  type="text"
+                  className="w-full mt-1 p-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-blue-400"
+                  placeholder="Enter your address"
+                />
+              </div>
+              <div>
+                <label className="block font-medium text-sm text-gray-700">
+                  Message
+                </label>
+                <textarea
+                  className="w-full mt-1 p-2 border rounded-md focus:outline-none focus:ring-2 focus:ring-blue-400"
+                  placeholder="Enter your message"
+                  rows="3"
+                ></textarea>
+              </div>
+              <button
+                type="submit"
+                className="w-full bg-[#001C48] text-white py-2 rounded-md hover:bg-blue-800 transition"
+              >
+                Submit
+              </button>
+            </form>
+          </div>
         </div>
       )}
     </header>

@@ -103,7 +103,7 @@ const ContactSection = () => {
               client-focused materials.
             </p>
             <div className="flex items-center gap-2 text-blue-600 font-semibold">
-              <span>📞</span> <span>+123 (4567) 890</span>
+              <span>📞</span> <span>+91 9555744498</span>
             </div>
             <iframe
               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d19805.70864148997!2d-0.1345638!3d51.5079138!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x487604cb4c84b7d5%3A0x2467eb1e9d7b0d94!2sLondon%20Eye!5e0!3m2!1sen!2suk!4v1665411014083!5m2!1sen!2suk"

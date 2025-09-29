@@ -13,13 +13,13 @@ const TopHeader = () => {
             {/* LEFT SECTION: PHONE | EMAIL | TIMING */}
             <div className="flex flex-wrap justify-center md:justify-start items-center text-center md:text-left space-x-0 sm:space-x-4">
               <div className="flex items-center px-2">
-                <span className="font-semibold">Phone:</span>&nbsp;1-885-665-2024
+                <span className="font-semibold">Phone:</span>&nbsp;+91 9555744498
               </div>
 
               <div className="hidden md:block border-l border-gray-400 h-4 mx-3"></div>
 
               <div className="flex items-center px-2">
-                <span className="font-semibold">Email:</span>&nbsp;info@bexi.com
+                <span className="font-semibold">Email:</span>&nbsp;abhishekyadav2294@gmail.com
               </div>
 
               <div className="hidden md:block border-l border-gray-400 h-4 mx-3"></div>

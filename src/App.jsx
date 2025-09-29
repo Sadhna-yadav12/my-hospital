@@ -6,7 +6,10 @@ import TopHeader from './Components/Header/TopHeader';
 import MainHeader from './Components/Header/MainHeader';
 import Home from './Components/Home/Home.jsx';
 import About from './Components/About/About.jsx'
+import Contact from './Components/Contact/Contact.jsx'
 import Footer from './Components/Footer/Footer.jsx';
+import Services from './Components/Services/Services.jsx';
+import Department from './Components/Department/DepartmentSection.jsx';
 
 const App = () => {
   const scrollRef = useRef(null);
@@ -64,7 +67,10 @@ const App = () => {
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/about" element={<About />} />
-            </Routes>
+              <Route path="/contact" element={<Contact />}/>
+              <Route path="/services" element={<Services />}/>
+              <Route path="/department" element={<Department />}/>
+            </Routes> 
             <Footer />
           </div>
         </div>

@@ -47,7 +47,7 @@ const Footer = () => {
           {/* 1. Logo & Company Info */}
           <div>
             <h2 className="text-3xl font-extrabold mb-4 tracking-wide">
-              YourLogo
+              Rudramayurveda
             </h2>
             <p className="text-gray-400 leading-relaxed mb-2 text-sm md:text-base">
               We are a leading company in providing quality products and
@@ -86,19 +86,19 @@ const Footer = () => {
               <p className="text-gray-400 mb-3 text-sm md:text-base flex items-center space-x-2">
                 <FaPhoneAlt className="text-cyan-400" />
                 <a
-                  href="tel:+1234567890"
+                  href="tel:+91 9555744498"
                   className="hover:text-cyan-400 transition-colors duration-300"
                 >
-                  +1 234 567 890
+                  +91 9555744498
                 </a>
               </p>
               <p className="text-gray-400 mb-3 text-sm md:text-base flex items-center space-x-2">
                 <FaEnvelope className="text-cyan-400" />
                 <a
-                  href="mailto:info@company.com"
+                  href="mailto: abhishekyadav2294@gmail.com"
                   className="hover:text-cyan-400 transition-colors duration-300"
                 >
-                  info@company.com
+                   abhishekyadav2294@gmail.com
                 </a>
               </p>
               <p className="text-gray-400 text-sm md:text-base flex items-center space-x-2">

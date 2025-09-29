@@ -38,7 +38,7 @@ const AboutSection = () => {
               alt="Doctor Signature"
               className="w-36 h-auto mb-2"
             />
-            <h4 className="text-xl font-semibold text-[#001C48]">Dr. Priya Mehta</h4>
+            <h4 className="text-xl font-semibold text-[#001C48]">Dr. Abhishek Yadav</h4>
             <p className="text-sm text-gray-500">Chief Medical Officer</p>
           </div>
         </div>
